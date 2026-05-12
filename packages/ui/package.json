@@ -82,13 +82,13 @@
 		"eslint-formatter-pretty": "^6.0.1",
 		"prettier": "^3.3.3",
 		"prop-types": "^15.8.1",
-		"storybook": "^8.4.4",
+		"storybook": "^8.6.17",
 		"turbo": "^2.3.0",
 		"typescript": "~5.5.4",
 		"unocss": "^0.60.4",
-		"vite": "^5.4.11",
+		"vite": "^6.4.2",
 		"vite-plugin-dts": "^3.9.1",
-		"vitest": "^2.1.5"
+		"vitest": "^4.1.6"
 	},
 	"engines": {
 		"node": ">=18"
