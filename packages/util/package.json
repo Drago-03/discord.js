@@ -75,9 +75,9 @@
 		"prettier": "^3.3.3",
 		"tsd": "^0.31.2",
 		"tsup": "^8.3.5",
-		"turbo": "^2.3.0",
+		"turbo": "^2.9.14",
 		"typescript": "~5.5.4",
-		"vitest": "^2.1.5"
+		"vitest": "^4.1.0"
 	},
 	"engines": {
 		"node": ">=18"
